@@ -1,0 +1,70 @@
+<html lang="es">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rick and Morty Explorer</title>
+
+  <link
+    rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+  />
+
+    </head>
+
+    <body>
+        <section class="section">
+    <div class="container">
+      <h1 class="title">Rick and Morty Explorer</h1>
+      <p class="subtitle">Explorador de personajes con Bulma y The Rick and Morty API</p>
+
+      <div id="status-message" class="notification is-info is-light">
+        Conectando con la API...
+      </div>
+      <div id="output"></div>
+
+      <div class="fixed-grid has-2-cols-mobile has-4-cols-desktop">
+        <div id="characters-grid" class="grid"></div>
+      </div>
+    </div>
+  </section>
+
+ <nav
+        class="pagination is-centered is-justify-content-center my-5"
+        role="navigation"
+        aria-label="pagination"
+      >
+      <div class="buttons is-centered">
+        <button id="prev-btn" class="button pagination-previous" disabled>
+          Anterior
+        </button>
+        <button id="next-btn" class="button pagination-next" disabled>
+          Siguiente
+        </button>
+        <ul class="pagination-list">
+          <li>
+            <span id="page-indicator" class="pagination-link is-current">
+              Página 1
+            </span>
+          </li>
+        </ul>
+      </nav>
+      </div>
+
+      <footer class="footer">
+  <div class="content has-text-centered">
+    <p>
+      <strong>Sean Jarvis</strong> &bull; Built with Bulma CSS.
+    </p>
+    <p>
+      <a href="https://rickandmortyapi.com/api/" target="_blank" rel="noopener noreferrer">
+        <strong>API 
+      </a>
+      &nbsp;&bull;&nbsp;
+      <a href="https://rickandmortyapi.com/" target="_blank" rel="noopener noreferrer">Rick and Morty API</a>
+      &nbsp;&bull;&nbsp;
+      <a href="https://github.com/your-repo" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </p>
+  </div>
+</footer>
+
+  <script src="Scipt/app.js"></script>
+ </body>
+</html>
